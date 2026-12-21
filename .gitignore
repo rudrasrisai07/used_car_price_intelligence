@@ -1,0 +1,14 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Collected listing data
+data/raw/*.csv
+data/processed/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
