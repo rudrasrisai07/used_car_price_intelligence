@@ -1,0 +1,501 @@
+year,brand,model,km_driven,fuel_type,transmission,price
+2006,Mahindra,Scorpio,200000,Diesel,Manual,100000
+2017,Mahindra,XUV500,72,Diesel,Manual,610000
+2017,Maruti Suzuki,Omni,125000,Petrol,Manual,255000
+2013,Maruti Suzuki,Alto K10,94000,Petrol,Manual,160000
+2026,Tata,Nexon,15000,CNG & Hybrids,Automatic,380000
+2020,Maruti Suzuki,Alto 800,36700,Petrol,Automatic,310000
+2021,Mahindra,Bolero Pik Up,65000,Diesel,Manual,700000
+2012,Maruti Suzuki,A Star,90000,Petrol,Automatic,189999
+2012,Maruti Suzuki,A Star,89000,Petrol,Automatic,184995
+2016,Mahindra,TUV 300,116000,Diesel,Automatic,4200000
+2016,Maruti Suzuki,Omni,27000,Petrol,Manual,150000
+2013,Volkswagen,Polo,53000,Petrol,Manual,285000
+1998,Maruti Suzuki,800,60000,Petrol,Manual,67000
+2013,Honda,Brio,96000,Petrol,Manual,195000
+2020,Maruti Suzuki,Celerio,179000,Petrol,Manual,250000
+2021,Skoda,Rapid,42000,Petrol,Manual,620000
+2021,Hyundai,Grand I10 Nios,31989,Petrol,Automatic,500000
+2010,Maruti Suzuki,SX4,78000,Petrol,Manual,240000
+2018,Chevrolet,Sail,30000,Petrol,Manual,225000
+2000,Maruti Suzuki,800,40000,Petrol,Manual,34000
+2014,Renault,Duster,120000,Diesel,Manual,475000
+2017,Hyundai,Grand I10,43000,Petrol,Manual,330000
+2023,Mahindra,Bolero Neo,91000,Diesel,Manual,750000
+2007,Maruti Suzuki,Alto 800,67000,Petrol,,110000
+2019,Maruti Suzuki,Swift,87000,Petrol,Automatic,425000
+2010,Maruti Suzuki,Alto,113000,Petrol,,140000
+2018,Maruti Suzuki,Brezza,13000,Diesel,Manual,550000
+2005,Hyundai,Santro,175000,Petrol,Manual,60000
+2011,Hyundai,Santro Xing,80000,Petrol,Automatic,40000
+2011,Mahindra,XUV500,210000,Diesel,Manual,300000
+2018,Maruti Suzuki,Dzire,110000,Petrol,Manual,460000
+2025,Maruti Suzuki,Brezza,10000,Petrol,Manual,890000
+2021,Mahindra,Scorpio Classic,90000,Diesel,Manual,1220000
+2019,Hyundai,I20,80000,Petrol,Manual,450000
+2012,Tata,Safari,125000,Diesel,Manual,245000
+2015,Ford,Ecosport,210000,Diesel,Manual,370000
+2018,Mahindra,XUV500,50000,Diesel,Automatic,900000
+2021,Kia,Sonet,95000,Petrol,Manual,800000
+2014,Audi,A4,129000,Diesel,Automatic,693000
+2023,Maruti Suzuki,Dzire,48200,Petrol,,670000
+2018,Mahindra,XUV500,89000,Diesel,Manual,579000
+2013,Force Motors,Force One,180000,Diesel,Manual,1600000
+2023,Mahindra,Bolero Neo,79000,Diesel,Manual,799000
+2005,Maruti Suzuki,Wagon R Flex Fuel,120,Petrol,Manual,70000
+2011,Maruti Suzuki,Alto,18,Petrol,Manual,155000
+2019,Maruti Suzuki,S Cross,42000,Diesel,Manual,565000
+2019,Mahindra,Marazzo,80000,Diesel,Manual,799000
+2008,Maruti Suzuki,Alto 800,20,Petrol,Manual,120000
+2011,Maruti Suzuki,Wagon R,99000,Petrol,Manual,100000
+2024,Maruti Suzuki,Dzire,32157,CNG & Hybrids,Manual,660000
+2017,Maruti Suzuki,Brezza,54000,Diesel,Manual,520000
+2013,Maruti Suzuki,Swift,98000,Diesel,Manual,260000
+2010,Chevrolet,Corvette,90000,Petrol,Manual,150000
+2008,Maruti Suzuki,Alto K10,40000,Petrol,Manual,120000
+2022,Mahindra,Scorpio,58000,Diesel,Manual,1260000
+2024,Maruti Suzuki,New Gen Swift,99968,Petrol,Manual,640000
+2007,Maruti Suzuki,Zen Estilo,120000,Petrol,Manual,50000
+2013,Hyundai,Verna,98000,Petrol,Manual,210000
+2014,Honda,Amaze,100000,Diesel,,200000
+2025,Skoda,Kylaq,17000,Petrol,Manual,860000
+2023,Kia,Seltos,78000,Diesel,Manual,1500000
+2007,Maruti Suzuki,Zen Estilo,120000,Petrol,Manual,49999
+2015,Maruti Suzuki,Swift,100000,Petrol,Manual,335000
+2019,Maruti Suzuki,Eeco,75000,Petrol,Automatic,300000
+2024,Toyota,Urban Cruiser Hyryder,23604,Petrol,Manual,901029
+2021,Mahindra,Thar,59000,Diesel,Automatic,1250000
+2017,BMW,5 Series,80000,Diesel,Automatic,1600000
+2009,Maruti Suzuki,Swift Dzire,125000,Petrol,Manual,170000
+2011,Nissan,Micra,85000,Petrol,Manual,155000
+2011,Hyundai,I20,85000,Petrol,Manual,185000
+2011,Toyota,Etios,58000,Petrol,Manual,215000
+2018,Maruti Suzuki,S Cross,85000,Diesel,Manual,525000
+2013,Jaguar,XF,88000,Diesel,Manual,875000
+2016,Audi,Q3,66000,Diesel,Automatic,1190000
+2013,Ford,Endeavour,140000,Diesel,Automatic,545000
+2023,Toyota,Urban Cruiser Hyryder,89500,CNG & Hybrids,Automatic,1500000
+2019,Ford,Ecosport,26000,Petrol,Automatic,460000
+2016,Hyundai,I10,74000,Petrol,Manual,285000
+2016,Maruti Suzuki,Swift Dzire,24000,Petrol,Manual,500000
+2019,Maruti Suzuki,Alto 800,45000,Petrol,Manual,299000
+2019,Mahindra,XUV500,77000,Diesel,Manual,699000
+2019,Maruti Suzuki,Wagon R,55855,Petrol,Manual,440000
+2013,Hyundai,EON,115000,Petrol,Manual,50000
+2021,Toyota,Innova Crysta,189000,Diesel,Manual,1485000
+2022,Mahindra,Thar,49000,Diesel,Automatic,1065000
+2017,Maruti Suzuki,Ciaz,80000,Petrol,Manual,389000
+2016,Maruti Suzuki,Dzire,940000,Diesel,Manual,295000
+2021,Maruti Suzuki,Alto 800,227168,CNG & Hybrids,Manual,290000
+2025,Mercedes-Benz,E Class,18000,Petrol,Automatic,7800000
+2021,Nissan,Magnite,55000,Petrol,Manual,490000
+2023,Mahindra,Thar,44000,Diesel,Manual,1150000
+2022,Toyota,Innova Crysta,85000,Diesel,Automatic,2190000
+2022,Volkswagen,Taigun,44200,Petrol,Manual,722000
+2015,Mahindra,XUV500,69514,Diesel,Manual,475000
+2014,Renault,Duster,59000,Diesel,Manual,380000
+2022,Mercedes-Benz,C Class,38700,Diesel,Automatic,3350000
+2015,Hyundai,EON,95800,Petrol,Manual,125000
+2022,Mercedes-Benz,C Class,38700,Diesel,Automatic,3350000
+2023,Volvo,S60,20000,Diesel,Automatic,2399000
+2022,Maruti Suzuki,S Presso,7187,Petrol,Manual,344999
+2016,Renault,Duster,58446,Diesel,Manual,299000
+2022,Skoda,Kushaq,75670,Petrol,Automatic,769000
+2024,MG,Hector,14100,Petrol,Manual,1485000
+2018,Ford,Ecosport,82602,Petrol,Automatic,650000
+2022,Mahindra,XUV700,56000,Diesel,Manual,1600000
+2024,Maruti Suzuki,Alto K10,70253,Petrol,Manual,375000
+2013,Maruti Suzuki,Estilo,135000,Petrol,Manual,130000
+2021,Mahindra,Thar,68000,Petrol,Manual,851000
+2019,Toyota,Etios,80000,Diesel,Manual,500000
+2022,Maruti Suzuki,Eeco,21,LPG,Manual,460000
+2021,Mahindra,Bolero,70186,Diesel,Manual,775000
+2010,Maruti Suzuki,Alto,45186,Petrol,Manual,130000
+2013,Toyota,Innova,15,Diesel,Manual,390000
+2023,Maruti Suzuki,Jimny,51000,Petrol,Automatic,1100000
+2021,Hyundai,I20,35000,Petrol,Manual,625000
+2018,Hyundai,Elite I20,67000,Petrol,Manual,485000
+2021,Volkswagen,Taigun,81000,Petrol,Manual,795000
+2023,MG,Hector Plus,24000,Diesel,Manual,1390000
+2017,Toyota,Innova Crysta,110000,Diesel,Automatic,1650000
+2021,Hyundai,Alcazar,34000,Petrol,Manual,1350000
+2015,Tata,Indica,92000,Diesel,,170000
+2021,Hyundai,Alcazar,34000,Petrol,Manual,1350000
+2025,Toyota,Urban Cruiser Taisor,20141,Petrol,Automatic,1200000
+2017,Hyundai,Grand I10,74000,Petrol,Manual,380000
+2017,Hyundai,Grand I10,74000,Petrol,Manual,380000
+2017,Hyundai,Grand I10,74000,Petrol,Manual,380000
+2014,Maruti Suzuki,Swift Dzire,151000,Diesel,Manual,400000
+2021,Hyundai,Alcazar,34000,Petrol,Manual,135000
+2013,Chevrolet,Sail U VA,45363,Petrol,Manual,198000
+2006,Hyundai,Santro,150000,Petrol,Manual,150000
+2009,Hyundai,I10,92300,Petrol,Automatic,85000
+2016,Hyundai,Xcent,142000,Diesel,Manual,250000
+2017,Hyundai,I20 Active,96585,Diesel,,386000
+2023,MG,Hector Plus,29000,Petrol,Automatic,1175000
+2023,Hyundai,Venue,48000,Petrol,Automatic,950000
+2026,Skoda,Slavia Facelift,300,Petrol,Automatic,1650000
+2022,Hyundai,Alcazar,85000,Diesel,Manual,1290000
+2021,Mahindra,XUV700,68000,Petrol,Automatic,4151000
+2019,Hyundai,I20,118999,Petrol,Manual,500000
+2021,Maruti Suzuki,Swift,92122,Petrol,Manual,551000
+2018,Maruti Suzuki,Celerio,27500,Petrol,Manual,375000
+2019,Hyundai,Grand I10,87000,Petrol,Manual,425000
+2013,Volkswagen,Polo,163000,Diesel,Manual,291000
+2019,BMW,5 Series,70000,Diesel,Automatic,2500000
+2019,Toyota,Innova Crysta,48000,Diesel,Manual,1490000
+2010,Maruti Suzuki,Wagon R,85000,Petrol,Manual,190000
+2017,Mercedes-Benz,S Class,72087,Diesel,Automatic,3700000
+2023,Hyundai,Creta,25000,Diesel,Manual,1650000
+2019,Hyundai,Xcent Prime,235000,Petrol,Manual,290000
+2019,Hyundai,I20,82000,Petrol,Manual,550000
+2017,Honda,Amaze,65000,Petrol,Manual,375000
+2026,Maruti Suzuki,Swift Dzire Tour,9400,Petrol,Manual,640000
+2020,Maruti Suzuki,Swift,49999,Petrol,Manual,499999
+2026,Toyota,Fortuner Legender,8100,Diesel,Automatic,4499000
+2026,Kia,Seltos,3500,Petrol,Manual,1490000
+2013,Mahindra,XUV500,130000,Diesel,Manual,380000
+2021,Volkswagen,Vento,23825,Petrol,Automatic,795000
+2017,Maruti Suzuki,Vitara Brezza,110000,Diesel,Manual,660000
+2023,Kia,Sonet,51000,Petrol,Manual,830000
+2023,MG,Hector,65000,Diesel,Manual,1439752
+2021,Mahindra,XUV300,87000,Diesel,Manual,805000
+2024,Land Rover,Range Rover Velar,28435,Diesel,Automatic,7950000
+2013,Ford,Ecosport,106000,Diesel,Manual,325000
+2025,Hyundai,Alcazar,8306,Petrol,Automatic,1845000
+2021,Honda,City,22000,Petrol,Automatic,890000
+2019,Hyundai,Creta,93560,Diesel,Manual,555550
+2018,Mercedes-Benz,E Class,58299,Petrol,Automatic,2358000
+2022,Toyota,Innova Crysta,83843,Diesel,Automatic,1990000
+2022,Jeep,Meridian,65000,Diesel,Automatic,2050000
+2016,Mahindra,XUV500,97000,Diesel,Manual,415000
+2021,Mahindra,XUV300,69100,Diesel,Automatic,645000
+2026,Kia,Seltos,22000,Petrol,Automatic,1750000
+2022,Skoda,Kodiaq,45000,Petrol,Automatic,2490000
+2013,Maruti Suzuki,Ertiga,65000,Petrol,Manual,455000
+2018,Hyundai,EON,37000,Petrol,Manual,242000
+2022,Toyota,Urban Cruiser,54560,Petrol,Manual,780000
+2013,Mahindra,XUV500,101000,Diesel,Manual,650000
+2010,Maruti Suzuki,Swift,100000,Petrol,Manual,180000
+2022,Maruti Suzuki,Swift,16522,Petrol,Manual,629999
+2020,Ford,Endeavour,81000,Diesel,Automatic,2900000
+2013,Mahindra,Verito,110000,Diesel,Manual,126000
+2010,Maruti Suzuki,Ritz,110000,Petrol,Manual,190000
+2015,Maruti Suzuki,Swift,74000,Petrol,Manual,510000
+2010,Maruti Suzuki,Swift,174000,Diesel,Manual,240000
+2019,Maruti Suzuki,Dzire,133000,Diesel,Manual,430000
+2018,Honda,City,35000,Petrol,Manual,695000
+2019,Mahindra,Scorpio,32001,Diesel,Manual,1040000
+2021,Ford,Endeavour,38000,Diesel,Automatic,3375000
+2021,Ford,Endeavour,38000,Diesel,Automatic,3375000
+2016,Honda,Jazz,108000,Petrol,Automatic,475000
+2017,Maruti Suzuki,Swift Dzire,60000,Petrol,Manual,470000
+2024,Jeep,Meridian,34000,Diesel,Automatic,2699000
+2023,Tata,Altroz,42000,Petrol,Manual,749000
+2023,Tata,Altroz,42000,Petrol,Manual,749000
+2023,Tata,Altroz,42000,Petrol,Manual,749000
+2023,Hyundai,Grand I10 Nios,53000,Petrol,Manual,590000
+2017,Audi,Q3,53400,Petrol,Automatic,1475000
+2017,Chevrolet,Enjoy,50411,Diesel,Manual,295000
+2023,Tata,Nexon,27542,Petrol,Manual,670000
+2013,Hyundai,I10,72000,Petrol,Manual,197000
+2016,Honda,Jazz,57000,Petrol,Manual,345000
+2018,Hyundai,Elite I20,61100,Petrol,Manual,490000
+2015,Honda,City,72000,Petrol,Manual,455000
+2015,Hyundai,Grand I10,59000,Petrol,Automatic,398000
+2019,Maruti Suzuki,Ertiga,82000,Diesel,Manual,1191000
+2017,Hyundai,Creta,44850,Petrol,Manual,630000
+2011,Hyundai,EON,100000,Petrol,,138000
+2015,Mercedes-Benz,C Class,75000,Petrol,Automatic,1450000
+2012,Maruti Suzuki,Swift,175000,Diesel,,155000
+2012,Audi,Q7,70625,Diesel,Automatic,970000
+2013,Jaguar,XF,78000,Diesel,Automatic,1130000
+2026,Maruti Suzuki,Dzire,8000,Petrol,Manual,660000
+2025,Toyota,Urban Cruiser,9000,Petrol,Manual,1200000
+2011,Maruti Suzuki,800,65000,Petrol,,98000
+2022,Toyota,VELLFIRE,120000,Petrol,Automatic,6000000
+2016,Hyundai,EON,52626,Petrol,Manual,190000
+2015,Mercedes-Benz,GLA,125000,Diesel,Automatic,895000
+2023,Mahindra,Thar,55000,Diesel,Manual,1369999
+2023,BMW,X7,54300,Petrol,Automatic,10500000
+2023,Hyundai,Creta,47000,Petrol,Manual,1225000
+2008,Mitsubishi,Pajero,130000,Diesel,Manual,350000
+2022,Hyundai,I20,24000,Petrol,Manual,649000
+2023,Maruti Suzuki,Swift,33400,CNG & Hybrids,Manual,175000
+2012,Maruti Suzuki,Eeco,140000,CNG & Hybrids,Manual,170000
+2018,Mahindra,XUV500,61000,Diesel,Manual,875000
+2014,Ford,Figo,109074,Diesel,Manual,190000
+2014,Ford,Figo,109074,Diesel,Manual,199000
+2018,Maruti Suzuki,Baleno,83000,Diesel,Manual,475000
+2010,Maruti Suzuki,Alto,117000,Petrol,Manual,120000
+2015,Hyundai,Creta,197000,Diesel,Automatic,420000
+2011,Hyundai,I20,49800,Diesel,Manual,350000
+2015,Honda,Jazz,120000,Petrol,,296960
+2015,Hyundai,New Elantra,75000,Petrol,Manual,555555
+2013,Maruti Suzuki,Alto 800,13000,Petrol,Automatic,150000
+2022,Maruti Suzuki,Brezza,49000,Petrol,Manual,945000
+2025,Hyundai,Venue,35780,Diesel,Manual,905000
+2016,Maruti Suzuki,Wagon R,73000,Petrol,Manual,250000
+2017,Mercedes-Benz,E Class,58000,Diesel,Automatic,2095000
+2015,Hyundai,Grand I10,72000,Petrol,Manual,310000
+2023,Hyundai,I20,25676,Petrol,Automatic,745000
+2018,Hyundai,Tucson,76610,Petrol,Manual,520000
+2021,Hyundai,Venue,26214,Petrol,Automatic,755000
+2017,Maruti Suzuki,Alto K10,36000,Petrol,Manual,245000
+2020,Hyundai,Venue,19390,Petrol,Manual,650000
+2022,Tata,Harrier,53425,Diesel,Automatic,1585000
+2024,Hyundai,Aura,26000,CNG & Hybrids,Manual,650000
+2024,Hyundai,Creta,58000,Petrol,Manual,1600000
+2022,Maruti Suzuki,S Presso,23787,Petrol,Manual,355000
+2025,Hyundai,Alcazar,4950,Petrol,Manual,1649000
+2013,Renault,Duster,96000,Diesel,Manual,225000
+2025,Maruti Suzuki,Dzire,14500,Petrol,Manual,820000
+2016,Hyundai,Xcent,55000,Petrol,Manual,325000
+2024,Maruti Suzuki,Grand Vitara,41455,Petrol,Manual,1075000
+2021,Hyundai,Venue,50394,Petrol,Manual,775000
+2018,Maruti Suzuki,Ertiga,46258,Diesel,Manual,775000
+2018,Hyundai,I20 Active,39000,Petrol,Manual,500000
+2024,Kia,Carens,13000,Petrol,Manual,1045000
+2012,Mahindra,Quanto,90000,Diesel,Manual,175000
+2023,Mahindra,Thar,44000,Diesel,Automatic,1050000
+2024,Mahindra,Scorpio Classic,52000,Diesel,Manual,1575000
+2010,Hyundai,Santro,60000,Petrol,Manual,175000
+2015,Volkswagen,Vento,82000,Diesel,Manual,225000
+2013,Maruti Suzuki,800,81000,Petrol,Manual,140000
+2022,Maruti Suzuki,Wagon R,22,Petrol,Manual,550000
+2012,Maruti Suzuki,Wagon R,78000,Petrol,Manual,160000
+2017,Maruti Suzuki,Alto 800,72000,Petrol,Automatic,250000
+2023,Mahindra,Thar,50000,Petrol,Manual,1200000
+2011,Hyundai,I10,100000,Petrol,Automatic,145000
+2013,Maruti Suzuki,Swift,99000,Petrol,Manual,250000
+2024,Mahindra,Thar Roxx,54000,Diesel,Manual,1550000
+2019,Hyundai,Grand I10,55000,Petrol,Manual,405000
+2010,Ford,Figo,49738,Petrol,Manual,300000
+2023,Tata,Nexon,13000,Petrol,Automatic,795000
+2012,Mahindra,XUV500,91000,Diesel,Manual,280000
+2025,Tata,Nexon,10000,Petrol,Manual,880000
+2010,Maruti Suzuki,Alto,140000,Petrol,Manual,90000
+2015,Hyundai,Verna,99000,Diesel,Manual,320000
+2024,Kia,Seltos,22000,Petrol,Manual,1220000
+2020,Maruti Suzuki,Vitara Brezza,59000,Petrol,Manual,590000
+2018,Honda,WR V,62000,Petrol,Manual,590000
+2016,Land Rover,Discovery,66000,Diesel,Automatic,1449991
+2026,Maruti Suzuki,Baleno,6500,Petrol,Manual,720000
+2026,Tata,Tiago NRG,25700,CNG & Hybrids,Manual,320000
+2019,Maruti Suzuki,Wagon R,49000,Petrol,Manual,369000
+2023,Kia,Sonet,52002,Diesel,Automatic,875000
+2023,Hyundai,Creta,50500,Petrol,Manual,1280000
+2018,Hyundai,Creta,146229,Petrol,Manual,800000
+2010,Maruti Suzuki,Dzire,20,Diesel,Manual,150000
+2020,Maruti Suzuki,Wagon R,36000,Petrol,Manual,380000
+2023,Tata,Nexon EV,80000,Electric,Automatic,800000
+2023,Toyota,Innova Crysta,67000,Diesel,Manual,1751000
+2017,Honda,Brio,77000,Petrol,Manual,270000
+2010,Maruti Suzuki,A Star,134000,Petrol,Manual,219999
+2016,Renault,Duster,130000,Diesel,Manual,295000
+2015,Hyundai,New Elantra,50500,Petrol,Manual,485000
+2012,Mahindra,Bolero,83000,Diesel,Manual,360000
+2017,Maruti Suzuki,Vitara Brezza,53000,Diesel,Manual,499999
+2015,Tata,Indigo Ecs,80000,Diesel,Manual,250000
+2013,Mahindra,XUV500,130000,Diesel,Manual,290000
+2012,Hyundai,EON,76000,Petrol,Manual,220000
+2018,Maruti Suzuki,S Cross,102473,Diesel,Manual,650000
+2022,Maruti Suzuki,Dzire,120000,Petrol,Manual,550000
+2024,Toyota,Fortuner,76000,Diesel,Automatic,4100000
+2025,MG,Gloster,62700,Diesel,Automatic,3250000
+2022,Toyota,Fortuner Legender,90197,Diesel,Manual,2950000
+2022,Kia,Seltos,88000,Diesel,Manual,1450000
+2021,Renault,KWID,66000,Petrol,Manual,380000
+2010,Hyundai,I10,44994,Petrol,Manual,175000
+2020,Maruti Suzuki,Ertiga,78000,CNG & Hybrids,Manual,825000
+2015,Tata,Zest,87500,Petrol,Manual,170000
+2023,Hyundai,I20,45000,Petrol,Manual,580000
+2019,Hyundai,Verna,24000,Petrol,Manual,625000
+2021,Kia,Seltos,46000,Diesel,Manual,1100000
+2022,Volvo,S90,27000,Petrol,Automatic,4200000
+2015,Hyundai,I20,77000,Petrol,Manual,220000
+2010,Hyundai,I20,150000,Diesel,Manual,141000
+2017,Hyundai,Creta,90000,Diesel,Manual,624999
+2019,Maruti Suzuki,Brezza,61000,Diesel,Manual,724999
+2019,Maruti Suzuki,Brezza,61000,Diesel,Manual,724999
+2020,Maruti Suzuki,Swift Dzire,40000,Petrol,Manual,524999
+2020,Maruti Suzuki,Swift Dzire,40000,Petrol,Manual,524999
+2013,Toyota,Fortuner,135000,Diesel,Automatic,790000
+2014,Hyundai,Verna,87000,Diesel,Manual,374999
+2010,Hyundai,I20,150000,Diesel,Manual,151000
+2019,Honda,Amaze,53000,Diesel,Manual,490000
+2019,Maruti Suzuki,Swift Dzire,99000,Diesel,Manual,574000
+2014,Volkswagen,Vento,69000,Petrol,Automatic,190000
+2014,Hyundai,Verna,87000,Diesel,Manual,374999
+2021,Renault,Kiger,89000,Petrol,Manual,524999
+2021,Renault,Kiger,89000,Petrol,Manual,524999
+2017,Renault,Duster,89000,Diesel,Automatic,399999
+2017,Renault,Duster,89000,Diesel,Automatic,399999
+1999,Maruti Suzuki,Gypsy,150000,Diesel,Manual,225000
+2024,Maruti Suzuki,Wagon R,96000,CNG & Hybrids,Manual,474999
+2014,Datsun,RediGO,90000,Petrol,Manual,85000
+2024,Maruti Suzuki,Wagon R,96000,CNG & Hybrids,Manual,474999
+2022,Tata,Harrier,114000,Diesel,Manual,1400000
+2012,Maruti Suzuki,Ritz,69000,Diesel,Manual,195000
+2021,Kia,Carnival,82000,Diesel,Automatic,2000000
+2018,Hyundai,Grand I10 Prime,130000,Diesel,Manual,360000
+2026,Maruti Suzuki,Wagon R,4500,Petrol,Automatic,615000
+2024,Toyota,Innova Hycross,51000,Petrol,Automatic,2850000
+2008,Maruti Suzuki,Alto 800,95334,Petrol,Manual,150000
+2012,Hyundai,Verna,83000,Diesel,Manual,285000
+2012,Audi,Q5,137700,Diesel,Automatic,460000
+2014,Toyota,Etios,71000,Diesel,Manual,450000
+2012,Hyundai,I10,57000,Petrol,Manual,199000
+2024,BMW,X1,29200,Diesel,Automatic,3900000
+2022,Mahindra,XUV700,99790,Diesel,Manual,1750000
+2023,Maruti Suzuki,Swift Dzire,56196,Petrol,Manual,680000
+2025,Volkswagen,Taigun,23500,Petrol,Automatic,1350000
+2021,Toyota,Innova Crysta,209000,Diesel,Manual,1975000
+2020,Hyundai,Verna,112000,Diesel,Automatic,1095000
+2022,Maruti Suzuki,Wagon R,70027,CNG & Hybrids,Manual,450000
+2018,Skoda,Rapid,76000,Diesel,Automatic,899000
+2025,MG,Windsor EV,18400,Electric,Automatic,1775000
+2021,Ford,Ecosport,96000,Diesel,Manual,750000
+2021,Mini,Cooper S,35781,Petrol,Automatic,2990000
+2018,Datsun,GO Plus,37000,Petrol,Manual,220000
+2022,Hyundai,Creta,72000,Petrol,Manual,1075000
+2016,Maruti Suzuki,Celerio,72000,CNG & Hybrids,Automatic,295000
+2019,Honda,Amaze,74000,Diesel,Manual,590000
+2023,Tata,Safari,25000,Diesel,Manual,1175000
+2020,Kia,Seltos,100000,Diesel,Automatic,1050000
+2020,Ford,Endeavour,132000,Diesel,Automatic,1975000
+2022,Mahindra,XUV700,105000,Diesel,Automatic,1475000
+2018,Hyundai,Creta,63000,Diesel,Manual,580000
+2017,BMW,X1,100001,Diesel,Automatic,1390000
+2021,Maruti Suzuki,Eeco,45000,CNG & Hybrids,Automatic,450000
+2007,Maruti Suzuki,Wagon R,120000,Petrol,Manual,145000
+2020,Kia,Seltos,72000,Petrol,Automatic,1099000
+2016,Tata,Bolt,153000,Diesel,Manual,325000
+2014,Honda,Amaze,129000,Petrol,Manual,275000
+2020,Renault,KWID,80000,Petrol,Manual,325000
+2018,Maruti Suzuki,Brezza,98000,Diesel,Automatic,790000
+2015,Maruti Suzuki,Swift,94000,Petrol,Manual,450000
+2024,Tata,Nexon,36780,Petrol,Manual,850000
+2025,Hyundai,Creta,14300,Diesel,Manual,1649000
+2021,Toyota,Innova Crysta,61800,Diesel,Manual,2000000
+2023,Toyota,Innova Hycross,33066,Petrol,Automatic,3159999
+2022,Mahindra,Thar,38000,Diesel,Automatic,1315000
+2022,Tata,Safari,15150,Diesel,Automatic,1575000
+2018,Jeep,Compass,35000,Petrol,Manual,785000
+2021,Maruti Suzuki,Wagon R,31000,CNG & Hybrids,Manual,515000
+2023,Maruti Suzuki,Wagon R,74000,CNG & Hybrids,Manual,600000
+2024,Mahindra,XUV700,48528,Diesel,Manual,1840000
+2021,Tata,Harrier,79989,Diesel,Manual,1350000
+2023,Hyundai,Venue,55003,Petrol,Automatic,875000
+2012,Mahindra,XUV500,131200,Diesel,Manual,275000
+2022,Maruti Suzuki,Swift,175000,Petrol,Automatic,500000
+2023,Honda,Amaze,7823,Petrol,Automatic,775000
+2023,Toyota,Fortuner,70100,Diesel,Automatic,3849000
+2018,Honda,City,65000,Petrol,Automatic,525000
+2017,Nissan,Terrano,80000,Diesel,Manual,350000
+2019,Hyundai,Santro,60000,CNG & Hybrids,Manual,370000
+2021,Mahindra,Thar,58621,Petrol,Automatic,950000
+2022,BMW,X1,44000,Petrol,Automatic,2650000
+2021,Hyundai,Tucson,88000,Petrol,Automatic,1275000
+2019,Hyundai,Verna,40000,LPG,Automatic,750000
+2022,BMW,X1,44000,Petrol,Automatic,2650000
+2017,Volkswagen,Polo,50000,Petrol,Manual,225000
+2023,Toyota,Fortuner,85000,Diesel,Automatic,3775000
+2020,Tata,Nexon,67000,Petrol,Automatic,525000
+2022,Kia,Seltos,46000,Petrol,Manual,995000
+2021,Maruti Suzuki,Brezza,77705,Petrol,Manual,655000
+2017,BMW,X1,97000,Diesel,Automatic,1900000
+2017,BMW,X1,97000,Diesel,Automatic,1900000
+2017,BMW,X1,97000,Diesel,Automatic,1900000
+2015,Toyota,Fortuner,120000,Diesel,Manual,1250000
+2023,Maruti Suzuki,XL6,64000,Petrol,Automatic,1300000
+2025,Maruti Suzuki,Jimny,15000,Petrol,Manual,1299999
+2023,Maruti Suzuki,Wagon R,51000,CNG & Hybrids,Manual,150000
+2000,Maruti Suzuki,Omni,50000,LPG,Manual,65000
+2023,Hyundai,Alcazar,33500,Diesel,,1850000
+2015,Renault,Pulse,88000,Diesel,Manual,300000
+2011,Mahindra,Scorpio,300000,Diesel,Manual,250000
+2014,Renault,Duster,107000,Diesel,Manual,265000
+2015,Maruti Suzuki,Wagon R,11000,Petrol,Manual,270000
+2008,Hyundai,Santro Xing,90000,Petrol,Manual,75000
+2022,Mahindra,Thar,61000,Diesel,Manual,1200000
+2007,Maruti Suzuki,Alto,92000,Petrol,Manual,95000
+2013,Hyundai,Santro Xing,60000,Petrol,Manual,95000
+2012,Hyundai,Santro Xing,147000,Petrol,Manual,175000
+2026,Maruti Suzuki,New Gen Swift,7913,Petrol,Manual,575000
+2021,Tata,Nexon,37000,Petrol,Manual,599999
+2026,MG,Hector,11000,Petrol,Automatic,1550000
+2013,Ford,Ecosport,90000,Diesel,Manual,245000
+2023,Hyundai,Grand I10 Nios,10450,Petrol,Manual,500000
+2015,Tata,Safari Storme,75000,Diesel,Manual,295000
+2016,Maruti Suzuki,Alto K10,80,Petrol,Manual,300000
+2017,Maruti Suzuki,Alto 800,72000,Petrol,,250000
+2011,BMW,3 Series,119000,Diesel,Automatic,230000
+2018,Maruti Suzuki,Ciaz,69000,Petrol,Manual,520000
+2014,Toyota,Etios Cross,110000,Diesel,Manual,330000
+2009,Maruti Suzuki,Wagon R,145000,Petrol,Manual,135000
+2017,Maruti Suzuki,Dzire,85000,Petrol,Manual,430000
+2017,Mahindra,Bolero,90000,Diesel,Manual,470000
+2023,Mahindra,Scorpio Classic,74000,Diesel,Manual,1720000
+2014,Honda,City,85000,Diesel,Manual,380000
+2014,Hyundai,EON,77777,Petrol,Manual,160000
+2008,Mahindra,Bolero,646161,Diesel,Manual,250000
+2012,Mahindra,Bolero,160000,Diesel,Manual,240000
+2011,Volkswagen,Polo GTI,73000,Petrol,Manual,145000
+2011,Maruti Suzuki,Eeco,91000,Petrol,Manual,199999
+2016,Maruti Suzuki,Ciaz,150000,Petrol,Manual,460000
+2020,Maruti Suzuki,Baleno,34000,Petrol,Manual,590000
+2013,Skoda,Rapid,95000,Petrol,Manual,240000
+2014,Hyundai,Grand I10,105000,Petrol,Manual,240000
+2017,Maruti Suzuki,Ciaz,142000,Petrol,Manual,335000
+2016,Maruti Suzuki,800,45000,Petrol,Manual,195000
+2019,Maruti Suzuki,Brezza,62000,Diesel,Manual,655000
+2015,Volkswagen,Jetta,73000,Diesel,Manual,455000
+2019,Tata,Tigor,50000,Petrol,Manual,350000
+2010,Hyundai,I10,73000,Petrol,Manual,115000
+2015,Maruti Suzuki,Swift Dzire Tour,168721,Diesel,Manual,200000
+2025,Maruti Suzuki,Dzire,28000,Petrol,Manual,640000
+2018,Hyundai,I20 Active,25000,Petrol,,375000
+2018,Honda,Amaze,63162,Petrol,Manual,450000
+2014,Maruti Suzuki,Swift,75000,Diesel,Manual,265000
+2018,Honda,Amaze,55192,Petrol,Manual,395000
+2009,Hyundai,I10,90000,Petrol,Manual,160000
+2014,Maruti Suzuki,Swift,50000,Petrol,Manual,599999
+2012,Maruti Suzuki,Swift Dzire,193000,Diesel,Manual,201500
+2021,Ford,Ecosport,22,Diesel,Manual,700000
+2019,Datsun,GO,110000,Petrol,Automatic,290000
+2014,Maruti Suzuki,Ertiga,55000,Petrol,Manual,385000
+2010,Maruti Suzuki,Alto 800,139577,Petrol,Manual,130000
+2016,Maruti Suzuki,Alto 800,65000,Petrol,Manual,200000
+2023,Maruti Suzuki,Baleno,79000,Petrol,Manual,605000
+2019,Hyundai,Creta,65000,Diesel,Manual,765000
+2022,Maruti Suzuki,Vitara Brezza,36248,Petrol,Manual,791000
+2023,Mahindra,Scorpio Classic,60000,Diesel,Manual,1251000
+2021,Maruti Suzuki,XL6,35000,Petrol,Manual,1011000
+2017,Hyundai,Creta,4532,Diesel,Manual,675000
+2019,Ford,Figo,65000,Petrol,Manual,285000
+2021,Mahindra,Scorpio,46000,Diesel,Manual,1275000
+2024,Maruti Suzuki,Swift Dzire Tour,60000,CNG & Hybrids,Manual,675000
+2022,Maruti Suzuki,Swift,35000,Petrol,Manual,575000
+2020,Honda,City,65000,Petrol,Manual,601000
+2025,Mahindra,Scorpio Classic,31000,,Manual,1745000
+2009,Hyundai,I10,100000,Petrol,Manual,150000
+2013,Maruti Suzuki,800,50075,Petrol,Manual,115000
+2023,Maruti Suzuki,Celerio,54000,Petrol,Manual,450000
+2010,Maruti Suzuki,800,45000,Petrol,Manual,90000
+2025,Mahindra,Bolero,920000,Diesel,Manual,23578
+2018,Renault,Duster,141,Diesel,Manual,370000
+2022,Mahindra,Thar,55000,Petrol,Automatic,1035000
+2016,Mahindra,XUV500,77000,Diesel,Manual,575000
+2021,Hyundai,Venue,56150,Petrol,Manual,610000
+2017,Mahindra,Scorpio,78214,Diesel,Manual,785000
+2022,Mahindra,Bolero,68000,Diesel,Manual,695000
+2017,Renault,KWID,110000,Petrol,Manual,190000
+2015,Maruti Suzuki,Celerio X,18,Petrol,,260000
+2013,Maruti Suzuki,Wagon R,76000,Petrol,Manual,225000
+2022,Ferrari,Portofino,5700,Petrol,Automatic,49000000
+2021,Mini,Cooper Convertible,27049,Petrol,Automatic,3900000
+2016,Toyota,Innova,130000,Diesel,Manual,575000
+2018,Hyundai,I20,56500,Petrol,Automatic,450000
+2019,Hyundai,Elite I20,47000,Petrol,Manual,450000
+2017,Maruti Suzuki,Dzire,94000,Petrol,Manual,375000
